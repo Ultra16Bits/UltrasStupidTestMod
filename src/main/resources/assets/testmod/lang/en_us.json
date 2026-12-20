@@ -1,3 +1,5 @@
 {
-  "item.testmod.bath_salts": "Bath Salts"
+  "item.testmod.bath_salts": "Bath Salts",
+
+  "block.testmod.baron_block": "Block of Something"
 }

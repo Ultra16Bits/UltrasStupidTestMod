@@ -8,6 +8,6 @@ import net.minecraft.item.consume.ApplyEffectsConsumeEffect;
 import static net.minecraft.component.type.ConsumableComponents.food;
 
 public class ModConsumableComponents {
-    public static final ConsumableComponent BATH_SALTS = food().consumeEffect(new ApplyEffectsConsumeEffect(new StatusEffectInstance(StatusEffects.INSTANT_DAMAGE, 10, 5))).build();
+    public static final ConsumableComponent BATH_SALTS = food().consumeEffect(new ApplyEffectsConsumeEffect(new StatusEffectInstance(StatusEffects.NAUSEA, 600, 5))).build();
 
 }
